@@ -1,0 +1,16 @@
+{
+  "name": "Dark Poly",
+  "appearance": "dark",
+  "bg": "#151515",
+  "text": "#e5e5e5",
+  "accent": "#b9c3cf",
+  "background": {
+    "scene": "dark-poly.js",
+    "sky": [
+      "#151515",
+      "#151515"
+    ],
+    "speed": 1,
+    "veil": 0.12
+  }
+}
